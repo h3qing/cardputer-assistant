@@ -206,6 +206,7 @@ jobs:
           name: mac-shots
           path: ${{ runner.temp }}/shots
           if-no-files-found: ignore
+          retention-days: 7
       - name: Build-path gate tests (the release binary must not name the build machine)
         run: scripts/test_check_build_paths.sh
       - name: App bundle (release, icon, ad-hoc signature, verified, no build paths)
